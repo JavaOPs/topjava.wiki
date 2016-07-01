@@ -37,3 +37,10 @@ Ctrl+Shift+A:  справочник (поиск) по использованию
 - Перегружаете IDEA
 - В IDEA Settings нужно сделать схеме Save As с именем, отличным от Default:
 ![idea_fonts](https://cloud.githubusercontent.com/assets/11200258/11875035/b09d058c-a4f3-11e5-9d35-88e1b607c310.png)
+
+<hr>
+### Добавить JPA:
+![image](https://cloud.githubusercontent.com/assets/13649199/16520055/134bfb42-3f96-11e6-8653-2b75cf3b0f52.png)
+
+![image](https://cloud.githubusercontent.com/assets/13649199/16520135/b87ba914-3f96-11e6-8758-4ebd45443165.png)
+
