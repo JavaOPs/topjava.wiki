@@ -51,10 +51,11 @@ Version control -> Log
 <hr>
 ## Patch не накатывается (предлагает merge)
 
-Вероятнее всего Ваша ветка master не соответствует моей.
-Нужно сравнить проблемный файл:
+**Вероятнее всего Ваша ветка master не соответствует моей. Нужно просто сравнить проблемный файл.**
 
-посмотреть содержимое файла для определенной версии в IDEA можно
+ Нарпимер открываете проблемный класс на github в режиме Raw (кнопка справа вверху над классом) `https://raw.githubusercontent.com/JavaWebinar/topjava07/master/src/main/java/ru/javawebinar/topjava/web/meal/UserMealRestController.java`, копируете его (`Ctrl+A, Ctrl+C`) и сравниваете со своим в IDEA: `View->Compare with Clipboard`.
+
+В более общем случае (когда github уже ушел вперед) посмотреть содержимое файла для определенной версии в IDEA можно
 через Git->History на файле:
 ![idea_history](https://cloud.githubusercontent.com/assets/13649199/10560189/9f6b6046-750b-11e5-863e-6084cdeeb3ed.png)
 или на истории изменений Version Control->Log
