@@ -53,7 +53,7 @@ Version control -> Log
 
 **Вероятнее всего Ваша ветка master не соответствует моей. Нужно просто сравнить проблемный файл.**
 
- Нарпимер открываете проблемный класс на github в режиме Raw (кнопка справа вверху над классом) `https://raw.githubusercontent.com/JavaWebinar/topjava07/master/src/main/java/ru/javawebinar/topjava/web/meal/UserMealRestController.java`, копируете его (`Ctrl+A, Ctrl+C`) и сравниваете со своим в IDEA: `View->Compare with Clipboard`.
+ Нарпимер открываете проблемный класс на github в режиме Raw (кнопка справа вверху над классом, например `https://raw.githubusercontent.com/JavaWebinar/topjava02/master/src/main/java/ru/javawebinar/topjava/web/meal/UserMealRestController.java`, копируете его (`Ctrl+A, Ctrl+C`) и сравниваете со своим в IDEA: `View->Compare with Clipboard`.
 
 В более общем случае (когда github уже ушел вперед) посмотреть содержимое файла для определенной версии в IDEA можно
 через Git->History на файле:
