@@ -33,7 +33,7 @@ Git
 - выполняете HW1 Optional, `git commit/push`
 
 #### Урок 2:
-- перключаемся на `master`:  в IDEA внизу справа `Local Branches -> master -> checkout`
+- переключаемся на `master`:  в IDEA внизу справа `Local Branches -> master -> checkout`
 - apply `все патчи Lesson02`,  `git commit/push`
 - ...
 
@@ -53,7 +53,7 @@ Version control -> Log
 
 **Вероятнее всего Ваша ветка master не соответствует моей. Нужно просто сравнить проблемный файл.**
 
- Нарпимер открываете проблемный класс на github в режиме Raw (кнопка справа вверху над классом, например `https://raw.githubusercontent.com/JavaWebinar/topjava02/master/src/main/java/ru/javawebinar/topjava/web/meal/UserMealRestController.java`, копируете его (`Ctrl+A, Ctrl+C`) и сравниваете со своим в IDEA: `View->Compare with Clipboard`.
+ Например открываете проблемный класс на github в режиме Raw (кнопка справа вверху над классом, например `https://raw.githubusercontent.com/JavaWebinar/topjava02/master/src/main/java/ru/javawebinar/topjava/web/meal/UserMealRestController.java`, копируете его (`Ctrl+A, Ctrl+C`) и сравниваете со своим в IDEA: `View->Compare with Clipboard`.
 
 В более общем случае (когда github уже ушел вперед) посмотреть содержимое файла для определенной версии в IDEA можно
 через Git->History на файле:
@@ -69,7 +69,7 @@ Version control -> Log
 Сравнить содержимое можно скопировав содержимое из github в буфер:
 ![github_raw](https://cloud.githubusercontent.com/assets/13649199/10560439/304104e2-7514-11e5-9aea-16bf2466da83.png)
 
-и следать Compare with clipboard в IDEA:
+и сделать Compare with clipboard в IDEA:
 ![compare_with_clipboard](https://cloud.githubusercontent.com/assets/13649199/10560411/4be3809a-7513-11e5-914e-94b4efb5b08e.png)
 
 Если ваш файл совпадает с тем, что в репозитории и патч все равно не накатывается, напришите мне в личку- имя файла, номер патча и проблемные строки, я поправлю патч. Картинок с вашими ошибками слать НЕ НАДО, учимся грамотно определять и описывать проблему.
