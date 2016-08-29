@@ -10,6 +10,9 @@
 
 Ctrl+Shift+A:  справочник (поиск) по использованию горячих клавиш
 
+### Показывать строчки в IDEA:
+![image](https://cloud.githubusercontent.com/assets/13649199/18053369/b39438d6-6e07-11e6-8a74-dbf796ecb5d5.png)
+
 ### Деплой war в Tomcat (`Application Context` должен быть тот же, что и url приложения, деплоить надо `war exploded`)
 ![tomcat](https://cloud.githubusercontent.com/assets/975870/11599106/057932c4-9ad6-11e5-9e9e-fe9fd389532e.png)
 
