@@ -38,7 +38,7 @@ Ctrl+Shift+A:  справочник (поиск) по использованию
 
 <hr>
 ### Поменять фонт по умолчанию (DejaVu):
-- Скачиваете https://sourceforge.net/projects/dejavu/ и устанавливаете в систему
+- Скачиваете https://sourceforge.net/projects/dejavu/ и устанавливаете в операционную систему (<a href="http://netler.ru/ikt/windows7-font.htm">установка в Windows</a>)
 - Перегружаете IDEA
 - В IDEA Settings нужно сделать схеме Save As с именем, отличным от Default:
 ![idea_fonts](https://cloud.githubusercontent.com/assets/11200258/11875035/b09d058c-a4f3-11e5-9d35-88e1b607c310.png)
