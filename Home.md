@@ -23,7 +23,7 @@
 Участникам выдается лицензированный учебный ключ с ограничением: использование IDE только в учебнных целях.
 
 ### Общение по проекту ведется в группе skype и https://slack.com/
-<a href="https://get.slack.help/hc/en-us/articles/202288908-Formatting-your-messages">Форматирование сообщениq в slack </a>
+<a href="https://get.slack.help/hc/en-us/articles/202288908-Formatting-your-messages">Форматирование сообщений в slack </a>
 
 ### Из ваших вопросов:
 > Достаточно ли изучить технологии проекта, чтобы претендовать на должность junior/middle developer?
