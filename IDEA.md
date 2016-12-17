@@ -2,6 +2,8 @@
 
 ### <a href="https://www.youtube.com/watch?v=eq3KiAH4IBI">42 IntelliJ IDEA Tips and Tricks</a>
 
+### <a href="https://blog.jetbrains.com/idea/2016/12/ide-features-trainer/">IDEA Features Trainer</a>
+
 ### <a href="http://info.javarush.ru/idea_help/2014/01/22/Руководство-пользователя-IntelliJ-IDEA-Отладчик-.html">Отладчик IntelliJ IDEA</a>
 
 ### <a href="https://habrahabr.ru/post/279897/">Настройка Jetbrains IntelliJ Idea в Linux Ubuntu 14.04 LTS</a>
