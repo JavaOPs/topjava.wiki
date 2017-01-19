@@ -83,3 +83,8 @@ Version control -> Log
 ## Чем просматривать локально файлы в формате markdown ?
 - в IDEA, плагин **Markdown support**
 - в Chrome, плагин <a href="https://chrome.google.com/webstore/detail/markdown-preview/jmchmkecamhbiokiopfpnfgbidieafmd">Markdown Preview</a> (в опциях надо разрешить открывать файлы по ссылкам)
+
+## В spring-db.xml неактивные профили не становаться серыми
+
+Проверьте
+![image](https://cloud.githubusercontent.com/assets/13649199/22104238/562485bc-de4f-11e6-9efb-dc2f5e4132c6.png)
