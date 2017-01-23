@@ -10,6 +10,8 @@
 
 ### <a href="http://stackoverflow.com/questions/8942751/use-intellij-to-generate-class-diagram#26926334">Generate class diagram</a>
 
+### <a href="http://stackoverflow.com/a/40556256/548473">Debug JSP</a>
+
 Ctrl+Shift+A:  справочник (поиск) по использованию горячих клавиш
 
 ### Показывать строчки в IDEA:
@@ -56,8 +58,6 @@ Ctrl+Shift+A:  справочник (поиск) по использованию
 ![image](https://cloud.githubusercontent.com/assets/13649199/16520055/134bfb42-3f96-11e6-8653-2b75cf3b0f52.png)
 
 ![image](https://cloud.githubusercontent.com/assets/13649199/16520135/b87ba914-3f96-11e6-8758-4ebd45443165.png)
-
-### <a href="http://stackoverflow.com/a/40556256/548473">Debug JSP</a>
 
 ### Для динамической перегрузки ресурсов кнопка нажмите кнопку `Update Resource on Frame Deactivation`
 ![image](https://cloud.githubusercontent.com/assets/13649199/22221467/4819a2f4-e1c4-11e6-9d03-4fe7fcdaafb9.png)
