@@ -34,6 +34,7 @@ Ctrl+Shift+A:  справочник (поиск) по использованию
 ![image](https://cloud.githubusercontent.com/assets/13649199/22221277/52c03cb4-e1c3-11e6-9039-08787e31a505.png)
 
 <hr>
+
 ### Поставить кодировку UTF-8
 
 Выставьте в `Settings->File Encoding` везде UTF-8.
@@ -44,20 +45,26 @@ Ctrl+Shift+A:  справочник (поиск) по использованию
 ![utf-8](https://cloud.githubusercontent.com/assets/13649199/10559841/e1b65654-7501-11e5-8913-d2b5b4e25087.png)
 
 ### Выставить кодировку UTF-8 в консоли: 
+
 Добавьте в `IDEA_HOME\bin\idea64.exe.vmoptions` параметр JVM `-Dfile.encoding=UTF-8`
 
 <hr>
+
 ### Поменять фонт по умолчанию (DejaVu):
+
 - Скачиваете https://sourceforge.net/projects/dejavu/ и устанавливаете в операционную систему (<a href="http://netler.ru/ikt/windows7-font.htm">установка в Windows</a>)
 - Перегружаете IDEA
 - В IDEA Settings нужно сделать схеме Save As с именем, отличным от Default:
 ![idea_fonts](https://cloud.githubusercontent.com/assets/11200258/11875035/b09d058c-a4f3-11e5-9d35-88e1b607c310.png)
 
 <hr>
+
 ### Добавить JPA:
+
 ![image](https://cloud.githubusercontent.com/assets/13649199/16520055/134bfb42-3f96-11e6-8653-2b75cf3b0f52.png)
 
 ![image](https://cloud.githubusercontent.com/assets/13649199/16520135/b87ba914-3f96-11e6-8758-4ebd45443165.png)
 
 ### Для динамической перегрузки ресурсов кнопка нажмите кнопку `Update Resource on Frame Deactivation`
+
 ![image](https://cloud.githubusercontent.com/assets/13649199/22221467/4819a2f4-e1c4-11e6-9d03-4fe7fcdaafb9.png)
