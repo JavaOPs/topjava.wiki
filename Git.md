@@ -54,6 +54,7 @@ Version control -> Log
 
 #### Если изменения уже запушили, то нужно <a href="http://stackoverflow.com/questions/5509543/how-do-i-properly-force-a-git-push#12610763">их перетереть новым push с --force</a>
 <hr>
+
 ## Patch не накатывается (предлагает merge)
 
 **Вероятнее всего Ваша ветка master не соответствует моей. Нужно просто сравнить проблемный файл.**
