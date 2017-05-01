@@ -26,10 +26,13 @@ Ctrl+Shift+A:  справочник (поиск) по использованию
 ###   Ошибки Spring: There is more than one bean / Coudln't autowire:
 ![spring_ctx](https://cloud.githubusercontent.com/assets/13649199/10559681/96b8bcca-74ff-11e5-8203-8d0d4cf1bd19.png)
 
-
 Проверьте, что правильно выставлены профили Spring.
 
 ![image](https://cloud.githubusercontent.com/assets/13649199/25596554/58158758-2ed2-11e7-9d42-71501a700deb.png)
+
+Для тестовых контекстов поставьте чекбокс Check test files в Inspections.
+
+![image](https://cloud.githubusercontent.com/assets/13649199/18831817/8a858f22-83f0-11e6-837e-bf5317b33b3a.png)
 
 Проверьте - нет ли лишних бинов (или наоборот их не хватает) в Project Structure->Modules->Spring:
 
