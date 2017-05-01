@@ -28,7 +28,11 @@ Ctrl+Shift+A:  справочник (поиск) по использованию
 
 
 Проверьте, что правильно выставлены профили Spring.
+
+![image](https://cloud.githubusercontent.com/assets/13649199/25596554/58158758-2ed2-11e7-9d42-71501a700deb.png)
+
 Проверьте - нет ли лишних бинов (или наоборот их не хватает) в Project Structure->Modules->Spring:
+
 Если не работает редактирование- удалить и создать заново
 
 ![image](https://cloud.githubusercontent.com/assets/13649199/22221277/52c03cb4-e1c3-11e6-9039-08787e31a505.png)
