@@ -14,35 +14,33 @@
 
 Ctrl+Shift+A:  справочник (поиск) по использованию горячих клавиш
 
-### Показывать строчки в IDEA:
+## Показывать строчки в IDEA:
 ![image](https://cloud.githubusercontent.com/assets/13649199/18053369/b39438d6-6e07-11e6-8a74-dbf796ecb5d5.png)
 
-### Обновить зависимости в maven проекте:
+## Обновить зависимости в maven проекте:
 ![image](https://cloud.githubusercontent.com/assets/13649199/18507767/6b20f57e-7a7a-11e6-9f0c-8b175c152ff5.png)
 
-### Деплой war в Tomcat (`Application Context` должен быть тот же, что и url приложения, деплоить надо `war exploded`)
+## Деплой war в Tomcat (`Application Context` должен быть тот же, что и url приложения, деплоить надо `war exploded`)
 ![tomcat](https://cloud.githubusercontent.com/assets/975870/11599106/057932c4-9ad6-11e5-9e9e-fe9fd389532e.png)
 
-###   Ошибки Spring: There is more than one bean / Coudln't autowire:
+##   Ошибки Spring: There is more than one bean / Coudln't autowire:
 ![spring_ctx](https://cloud.githubusercontent.com/assets/13649199/10559681/96b8bcca-74ff-11e5-8203-8d0d4cf1bd19.png)
 
-Проверьте, что правильно выставлены профили Spring.
+### Проверьте, что правильно выставлены профили Spring.
 
 ![image](https://cloud.githubusercontent.com/assets/13649199/25596554/58158758-2ed2-11e7-9d42-71501a700deb.png)
 
-Для тестовых контекстов поставьте чекбокс Check test files в Inspections.
+### Для тестовых контекстов поставьте чекбокс Check test files в Inspections.
 
 ![image](https://cloud.githubusercontent.com/assets/13649199/18831817/8a858f22-83f0-11e6-837e-bf5317b33b3a.png)
 
-Проверьте - нет ли лишних бинов (или наоборот их не хватает) в Project Structure->Modules->Spring:
-
-Если не работает редактирование- удалить и создать заново
+### Проверьте - нет ли лишних бинов (или наоборот их не хватает) в Project Structure->Modules->Spring (если не работает редактирование- удалить и создать заново):
 
 ![image](https://cloud.githubusercontent.com/assets/13649199/22221277/52c03cb4-e1c3-11e6-9039-08787e31a505.png)
 
-<hr>
+-------------------------
 
-### Поставить кодировку UTF-8
+## Поставить кодировку UTF-8
 
 Выставьте в `Settings->File Encoding` везде UTF-8.
 
@@ -51,13 +49,13 @@ Ctrl+Shift+A:  справочник (поиск) по использованию
 Также можно сконвертировать файл в нужную кодировку внизу в строке статуса (View -> Status Bar поднят).
 ![utf-8](https://cloud.githubusercontent.com/assets/13649199/10559841/e1b65654-7501-11e5-8913-d2b5b4e25087.png)
 
-### Выставить кодировку UTF-8 в консоли: 
+## Выставить кодировку UTF-8 в консоли: 
 
 Добавьте в `IDEA_HOME\bin\idea64.exe.vmoptions` параметр JVM `-Dfile.encoding=UTF-8`
 
-<hr>
+---------------
 
-### Поменять фонт по умолчанию (DejaVu):
+## Поменять фонт по умолчанию (DejaVu):
 
 - Скачиваете https://sourceforge.net/projects/dejavu/ и устанавливаете в операционную систему (<a href="http://netler.ru/ikt/windows7-font.htm">установка в Windows</a>)
 - Перегружаете IDEA
@@ -66,12 +64,12 @@ Ctrl+Shift+A:  справочник (поиск) по использованию
 
 <hr>
 
-### Добавить JPA:
+## Добавить JPA:
 
 ![image](https://cloud.githubusercontent.com/assets/13649199/16520055/134bfb42-3f96-11e6-8653-2b75cf3b0f52.png)
 
 ![image](https://cloud.githubusercontent.com/assets/13649199/16520135/b87ba914-3f96-11e6-8758-4ebd45443165.png)
 
-### Для динамической перегрузки ресурсов кнопка нажмите кнопку `Update Resource on Frame Deactivation`
+## Для динамической перегрузки ресурсов кнопка нажмите кнопку `Update Resource on Frame Deactivation`
 
 ![image](https://cloud.githubusercontent.com/assets/13649199/22221467/4819a2f4-e1c4-11e6-9d03-4fe7fcdaafb9.png)
