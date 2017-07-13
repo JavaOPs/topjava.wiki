@@ -75,3 +75,8 @@ Ctrl+Shift+A:  справочник (поиск) по использованию
 ## Для динамической перегрузки ресурсов кнопка нажмите кнопку `Update Resource on Frame Deactivation`
 
 ![image](https://cloud.githubusercontent.com/assets/13649199/22221467/4819a2f4-e1c4-11e6-9d03-4fe7fcdaafb9.png)
+
+## В spring-db.xml неактивные профили не становаться серыми
+
+Проверьте
+![image](https://cloud.githubusercontent.com/assets/13649199/22104238/562485bc-de4f-11e6-9efb-dc2f5e4132c6.png)
