@@ -61,8 +61,16 @@ Version control -> Log
 
 ![resetcurrentbranch](https://cloud.githubusercontent.com/assets/13649199/10559911/03be0a98-7503-11e5-98c6-eea3f062aba5.png)
 
-#### Если изменения уже запушили, то нужно <a href="http://stackoverflow.com/questions/5509543/how-do-i-properly-force-a-git-push#12610763">их перетереть новым push с --force</a>
+### Если изменения уже запушили, то нужно <a href="http://stackoverflow.com/questions/5509543/how-do-i-properly-force-a-git-push#12610763">их перетереть новым `push --force`</a>
+
+Из IDEA:
+
+![git_force](https://user-images.githubusercontent.com/13649199/28744025-cf1d8aca-7460-11e7-82b0-f11d1c91a5d0.png)
+![git_force2](https://user-images.githubusercontent.com/13649199/28743999-5632a780-7460-11e7-8b57-8340b6c1c16c.png)
 <hr>
+
+## Обновить проект из github: `Ctrl+T`
+![update](https://user-images.githubusercontent.com/13649199/28744034-2fafcae2-7461-11e7-9d0d-dfb4fe0c4ae8.png)
 
 ## Patch не накатывается (предлагает merge)
 
