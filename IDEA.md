@@ -14,7 +14,9 @@
 
 ### <a href="http://stackoverflow.com/a/40556256/548473">Debug JSP</a>
 
-Ctrl+Shift+A:  справочник (поиск) по использованию горячих клавиш
+Справочник (поиск) по использованию горячих клавиш: `Ctrl+Shift+A`
+
+Если приложение работает, а IDEA отказывается и причина непонятна `File -> Invalidate Caches/Restart -> Invalidate and Restart`
 
 ## Показывать строчки в IDEA:
 ![image](https://cloud.githubusercontent.com/assets/13649199/18053369/b39438d6-6e07-11e6-8a74-dbf796ecb5d5.png)
