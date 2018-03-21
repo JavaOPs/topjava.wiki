@@ -82,3 +82,11 @@
 
 Проверьте
 ![image](https://cloud.githubusercontent.com/assets/13649199/22104238/562485bc-de4f-11e6-9efb-dc2f5e4132c6.png)
+
+## Непонятно что за класс/метод:
+Посмотреть javadoc: `Ctrl+N`:`имя_класса`
+Если нет исходников - попробовать загрузить через Maven (если не получается- можно попробовать вручную с [Maven Central](http://search.maven.org/#browse))
+
+![image](https://user-images.githubusercontent.com/13649199/37712797-0975ddf2-2d26-11e8-9ef0-4e7132b84d8f.png)
+
+Читать javadoc можно напрямую, либо через `Ctrl+Q`
