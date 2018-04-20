@@ -75,15 +75,19 @@ Version control -> Log
 
 ## Сравнить файл после определенного патча на github с локальным
 1. Идем в историю коммитов репозитория проекта:
+
 ![image](https://user-images.githubusercontent.com/13649199/39063950-59ffafd4-44d5-11e8-8b97-276fca11d460.png)
 
 2. Выбираем просмотр репозитория после нужного патча 
+
 ![image](https://user-images.githubusercontent.com/13649199/39064172-2f1c88d6-44d6-11e8-8388-ac3782f3902b.png)
 
 3. Выбираем проблемный файл в формате `Raw`
+
 ![image](https://user-images.githubusercontent.com/13649199/39064293-afa1d164-44d6-11e8-9ecf-46b669976852.png)
 
 4. Копируем в буфер и сравниваем со своим в IDEA
+
 ![image](https://user-images.githubusercontent.com/13649199/39064400-0f345dc2-44d7-11e8-8a79-5faad4bd75f8.png)
 
 ## Patch не накатывается (предлагает merge)
