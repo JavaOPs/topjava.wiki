@@ -10,6 +10,8 @@
 
 ### <a href="https://habrahabr.ru/post/279897/">Настройка Jetbrains IntelliJ Idea в Linux Ubuntu 14.04 LTS</a>
 
+### [Intellij Jvm Options Explained](https://github.com/FoxxMD/intellij-jvm-options-explained)
+
 ### <a href="http://stackoverflow.com/questions/8942751/use-intellij-to-generate-class-diagram#26926334">Generate class diagram</a>
 
 ### <a href="http://stackoverflow.com/a/40556256/548473">Debug JSP</a>
