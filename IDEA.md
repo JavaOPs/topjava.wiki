@@ -59,6 +59,8 @@
 
 Добавьте в `IDEA_HOME\bin\idea64.exe.vmoptions` параметр JVM `-Dfile.encoding=UTF-8`
 
+#### To configure JVM options:
+On the `Help` menu, click `Edit Custom VM Options`
 ---------------
 
 ## Поменять фонт по умолчанию (DejaVu):
