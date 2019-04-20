@@ -55,12 +55,13 @@
 Также можно сконвертировать файл в нужную кодировку внизу в строке статуса (View -> Status Bar поднят).
 ![utf-8](https://cloud.githubusercontent.com/assets/13649199/10559841/e1b65654-7501-11e5-8913-d2b5b4e25087.png)
 
-## Выставить кодировку UTF-8 в консоли: 
+### Выставить кодировку UTF-8 в консоли:
 
-Добавьте в `IDEA_HOME\bin\idea64.exe.vmoptions` параметр JVM `-Dfile.encoding=UTF-8`
+**Help menu -> Edit Custom VM Options**: добавьте JVM `-Dfile.encoding=UTF-8`
+### Советы по настройка остальных опций:
 
-#### To configure JVM options:
-On the `Help` menu, click `Edit Custom VM Options`
+- [Customize IntelliJ IDEA Memory](http://tomaszdziurko.com/2015/11/1-and-the-only-one-to-customize-intellij-idea-memory-settings)
+- [Increase IDE memory limit in IntelliJ IDEA](https://stackoverflow.com/questions/13578062)
 ---------------
 
 ## Поменять фонт по умолчанию (DejaVu):
