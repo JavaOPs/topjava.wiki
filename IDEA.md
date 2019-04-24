@@ -20,6 +20,14 @@
 
 Если приложение работает, а IDEA отказывается и причина непонятна `File -> Invalidate Caches/Restart -> Invalidate and Restart`
 
+### Выставить кодировку UTF-8 в консоли:
+
+**Help menu -> Edit Custom VM Options**: добавьте JVM `-Dfile.encoding=UTF-8`
+### Советы по настройка остальных опций:
+- [Slow startup time on Windows](https://youtrack.jetbrains.com/issue/IDEA-211178#focus=streamItem-27-3412218.0-0)
+- [Customize IntelliJ IDEA Memory](http://tomaszdziurko.com/2015/11/1-and-the-only-one-to-customize-intellij-idea-memory-settings)
+- [Increase IDE memory limit in IntelliJ IDEA](https://stackoverflow.com/questions/13578062)
+
 ## Показывать строчки в IDEA:
 ![image](https://cloud.githubusercontent.com/assets/13649199/18053369/b39438d6-6e07-11e6-8a74-dbf796ecb5d5.png)
 
@@ -55,13 +63,6 @@
 Также можно сконвертировать файл в нужную кодировку внизу в строке статуса (View -> Status Bar поднят).
 ![utf-8](https://cloud.githubusercontent.com/assets/13649199/10559841/e1b65654-7501-11e5-8913-d2b5b4e25087.png)
 
-### Выставить кодировку UTF-8 в консоли:
-
-**Help menu -> Edit Custom VM Options**: добавьте JVM `-Dfile.encoding=UTF-8`
-### Советы по настройка остальных опций:
-- [Slow startup time on Windows](https://youtrack.jetbrains.com/issue/IDEA-211178#focus=streamItem-27-3412218.0-0)
-- [Customize IntelliJ IDEA Memory](http://tomaszdziurko.com/2015/11/1-and-the-only-one-to-customize-intellij-idea-memory-settings)
-- [Increase IDE memory limit in IntelliJ IDEA](https://stackoverflow.com/questions/13578062)
 ---------------
 
 ## Поменять фонт по умолчанию (DejaVu):
