@@ -37,6 +37,10 @@
 ## Деплой war в Tomcat (`Application Context` должен быть тот же, что и url приложения, деплоить надо `war exploded`)
 ![tomcat](https://cloud.githubusercontent.com/assets/975870/11599106/057932c4-9ad6-11e5-9e9e-fe9fd389532e.png)
 
+## Remote debug в новой IDEA:
+Порт remote debug по умолчаниню у Tomcat: 8000
+![Remote debug](https://user-images.githubusercontent.com/13649199/59295289-fc22e980-8c8b-11e9-8720-967e1684185e.png)
+
 ##   Ошибки Spring: There is more than one bean / Coudln't autowire:
 ![spring_ctx](https://cloud.githubusercontent.com/assets/13649199/10559681/96b8bcca-74ff-11e5-8203-8d0d4cf1bd19.png)
 
