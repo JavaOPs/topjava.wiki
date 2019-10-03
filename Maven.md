@@ -7,6 +7,11 @@
 
 - <a href="https://maven.apache.org/settings.html">Настройки</a>
 
+## Не подтягивается зависимость (pom.xml в окошке Maven показывается красной). Причины: 
+  - **неверно закачалась. Чистим зависимость в локальном Maven репозитории. По умолчанию в `~/.m2` (для Windows это `c:\Users\[login]\.m2`) удаляем каталог зависимости, например `\org\slf4j\slf4j-api\1.7.28` и делаем Reimport All (первая кнопка окошка Maven)**
+  - Maven в режиме offline и не подключен к инету. Кнопка `Toggle Offline Mode` в IDEA окошке Maven 
+  - отсутствует в центральном maven репозитории. Проверяем тут [https://search.maven.org/#browse](https://search.maven.org/#browse)
+
 ## Ресурсы
 - <a href="http://maven.apache.org/">Home Page</a>
 - <a href="http://www.apache-maven.ru/">Maven по русски</a>.
