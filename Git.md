@@ -124,3 +124,7 @@ Version control -> Log
 - в IDEA, плагин **Markdown Navigator**
 - в Chrome, плагин <a href="https://chrome.google.com/webstore/detail/markdown-preview/jmchmkecamhbiokiopfpnfgbidieafmd">Markdown Preview</a> (в опциях надо разрешить открывать файлы по ссылкам)
 - можно вчекинить уроки себе с github репозиторий и смотреть через github
+
+## Если все поломалось:
+- откатываете ревизии до "хорошего" патча [Как откатить patch](#Как-откатить-patch) с выбором `Hard` (все локальные изменения также пропадут). Затем накатываете патчи заново по порядку.
+- Сделайте fork, либо `clone` с нашего репозиторий c уже примененными патчами. [Как клонировать проект, чтобы далее работать с ним самостоятельно](https://github.com/JavaOPs/basejava/blob/master/lesson/lesson1.md#настройка-проекта)
