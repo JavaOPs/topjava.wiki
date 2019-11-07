@@ -66,7 +66,7 @@ Version control -> Log
 
 Из IDEA:
 
-![git_force](https://user-images.githubusercontent.com/13649199/28744025-cf1d8aca-7460-11e7-82b0-f11d1c91a5d0.png)
+![git_force](https://user-images.githubusercontent.com/13649199/68410238-7b640d00-0199-11ea-8b45-577493455777.png)
 ![git_force2](https://user-images.githubusercontent.com/13649199/28743999-5632a780-7460-11e7-8b57-8340b6c1c16c.png)
 <hr>
 
