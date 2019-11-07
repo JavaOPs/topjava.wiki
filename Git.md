@@ -64,7 +64,7 @@ Version control -> Log
 
 ### Если изменения уже запушили, то нужно <a href="http://stackoverflow.com/questions/5509543/how-do-i-properly-force-a-git-push#12610763">их перетереть новым `push --force`</a>
 
-Из IDEA:
+В IDEA в `protected branches` убрать ветки, на которые требуется force push:
 
 ![git_force](https://user-images.githubusercontent.com/13649199/68410238-7b640d00-0199-11ea-8b45-577493455777.png)
 ![git_force2](https://user-images.githubusercontent.com/13649199/28743999-5632a780-7460-11e7-8b57-8340b6c1c16c.png)
