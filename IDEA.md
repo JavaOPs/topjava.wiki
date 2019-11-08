@@ -4,9 +4,9 @@
 
 ### <a href="https://blog.jetbrains.com/idea/2016/12/ide-features-trainer/">IDEA Features Trainer</a>
 
-### <a href="http://info.javarush.ru/idea_help/2014/01/22/Руководство-пользователя-IntelliJ-IDEA-Отладчик-.html">IntelliJ IDEA – Run / debug web application on Tomcat</a>
+### <a href="http://info.javarush.ru/idea_help/2014/01/22/Руководство-пользователя-IntelliJ-IDEA-Отладчик-.html">Отладчик IntelliJ IDEA</a>
 
-### <a href="https://www.mkyong.com/intellij/intellij-idea-run-debug-web-application-on-tomcat/">Отладчик IntelliJ IDEA</a>
+### <a href="https://www.mkyong.com/intellij/intellij-idea-run-debug-web-application-on-tomcat/">IntelliJ IDEA – Run / debug web application on Tomcat</a>
 
 ### [Advanced Breakpoint Settings in IDEA](https://nirlaor.wordpress.com/2011/02/10/advanced-breakpoint-settings-in-idea/)
 
