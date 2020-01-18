@@ -102,3 +102,10 @@
 ![image](https://user-images.githubusercontent.com/13649199/37712797-0975ddf2-2d26-11e8-9ef0-4e7132b84d8f.png)
 
 Читать javadoc можно напрямую, либо через `Ctrl+Q`
+
+## Внимание! Лизензия выдается JetBrains только один раз. 
+
+Если она закончилась, можно 
+- купить (скидка 25% на месячное продление после окончания лицензии)
+- получить на 3 месяца, [порешав задачи на Stepik](https://stepik.org/course/2262). Можно решать не выходя из IDEA через [EduTools плагин](http://javaops.ru/view/story/story21#edutools)
+- купить или попросить у знакомых [студенческую почту](https://www.jetbrains.com/student)
