@@ -136,3 +136,4 @@ Version control -> Log
   - `git remote -v`
   - `git remote set-url origin url_на_твой_репозиторий.git` - настройка pull
   - `git remote set-url --push origin url_на_твой_репозиторий.git` - настройка push
+  - `git push -u origin master` - первый push с свой репозиторий
