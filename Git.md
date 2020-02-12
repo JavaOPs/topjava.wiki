@@ -33,22 +33,34 @@ Git
 
 #### Домашнее задание HW0:
 - создать ветку `HW0`: в IDEA внизу справа `+ New Branch ->HW0`
+
 ![new_branch](https://cloud.githubusercontent.com/assets/13649199/13717279/8fcf7a42-e7f1-11e5-862f-b1fd3e302666.png)
-- выполняете Домашнее Задание (HW0), `git commit/push`
-- выполняете HW0 Optional, `git commit/push`
+
+- выполняете Домашнее Задание (HW0)
+- проверить каждое изменение в `Version Control:Local Changes` -> **commit**
+- выполняете HW0 Optional
+- проверить каждое изменение в `Version Control:Local Changes` -> **commit**
+- проверить, что все патчи корректно закомитились в `Version Control:Log` -> **push**
 
 #### Урок 1:
 - переключаемся на `master`:  в IDEA внизу справа `Local Branches -> master -> checkout`
-- apply `все патчи урока Lesson01`,  `git commit/push`
+- apply **каждый** патч урока `Lesson01`. 
+- проверить каждое изменение в `Version Control:Local Changes` -> **commit**
+- проверить, что все патчи корректно закомитились в `Version Control:Log` -> **push**
 
 #### Домашнее задание HW1:
 - создать ветку `HW1`: в IDEA внизу справа `+ New Branch ->HW1`
-- выполняете HW1, `git commit/push`
-- выполняете HW1 Optional, `git commit/push`
+- выполняете HW1
+- проверить каждое изменение в `Version Control:Local Changes` -> **commit**
+- выполняете HW1 Optional
+- проверить каждое изменение в `Version Control:Local Changes` -> **commit**
+- проверить, что все патчи корректно закомитились в `Version Control:Log` -> **push**
 
 #### Урок 2:
 - переключаемся на `master`:  в IDEA внизу справа `Local Branches -> master -> checkout`
-- apply `все патчи Lesson02`,  `git commit/push`
+- apply **каждый** патч урока `Lesson02`. 
+- проверить каждое изменение в `Version Control:Local Changes` -> **commit**
+- проверить, что все патчи корректно закомитились в `Version Control:Log` -> **push**
 - ...
 
 Так должна выглядеть ваш Version Control -> Log:
