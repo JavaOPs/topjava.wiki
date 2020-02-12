@@ -29,7 +29,8 @@ Git
 ## Как вести проект в локальном репозитории
 #### Вступительное занятие:
 - apply patch `Prepare_to_HW0.patch`
-- `git commit/push`
+- `git commit`
+- проверить, что все корректно закомитилось (в `Version Control:Local Changes` **пусто**) -> **push**
 
 #### Домашнее задание HW0:
 - создать ветку `HW0`: в IDEA внизу справа `+ New Branch ->HW0`
@@ -40,13 +41,13 @@ Git
 - проверить каждое изменение в `Version Control:Local Changes` -> **commit**
 - выполняете HW0 Optional
 - проверить каждое изменение в `Version Control:Local Changes` -> **commit**
-- проверить, что все патчи корректно закомитились в `Version Control:Log` -> **push**
+- проверить в `Version Control:Log`, что все патчи корректно закомитились и в `Version Control:Local Changes` **пусто**  -> **push**
 
 #### Урок 1:
 - переключаемся на `master`:  в IDEA внизу справа `Local Branches -> master -> checkout`
 - apply **каждый** патч урока `Lesson01`. 
 - проверить каждое изменение в `Version Control:Local Changes` -> **commit**
-- проверить, что все патчи корректно закомитились в `Version Control:Log` -> **push**
+- проверить в `Version Control:Log`, что все патчи корректно закомитились и в `Version Control:Local Changes` **пусто**  -> **push**
 
 #### Домашнее задание HW1:
 - создать ветку `HW1`: в IDEA внизу справа `+ New Branch ->HW1`
@@ -54,13 +55,13 @@ Git
 - проверить каждое изменение в `Version Control:Local Changes` -> **commit**
 - выполняете HW1 Optional
 - проверить каждое изменение в `Version Control:Local Changes` -> **commit**
-- проверить, что все патчи корректно закомитились в `Version Control:Log` -> **push**
+- проверить, что все патчи корректно закомитились в `Version Control:Log`, в `Version Control:Local Changes` **пусто** -> **push**
 
 #### Урок 2:
 - переключаемся на `master`:  в IDEA внизу справа `Local Branches -> master -> checkout`
 - apply **каждый** патч урока `Lesson02`. 
 - проверить каждое изменение в `Version Control:Local Changes` -> **commit**
-- проверить, что все патчи корректно закомитились в `Version Control:Log` -> **push**
+- проверить в `Version Control:Log`, что все патчи корректно закомитились и в `Version Control:Local Changes` **пусто**  -> **push**
 - ...
 
 Так должна выглядеть ваш Version Control -> Log:
