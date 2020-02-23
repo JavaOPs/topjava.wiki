@@ -80,6 +80,15 @@
 
 <hr>
 
+## Добавить поддержку DB в JDBC
+- сконфигурить DataSource
+- проверить включенный плагин `Database Tools and SQL` и `IntelliLang`
+- `Alt+Enter` на SQL и кликнуть на: 
+   - выбрать `Language Injection Settings`
+![image](https://user-images.githubusercontent.com/13649199/75113155-3f778980-565c-11ea-8094-1bd9a28d05c3.png)
+   - выбрать `PostgreSQL`
+![image](https://user-images.githubusercontent.com/13649199/75113178-70f05500-565c-11ea-8e84-9b524e41f29c.png)
+
 ## Добавить JPA:
 
 ![image](https://cloud.githubusercontent.com/assets/13649199/16520055/134bfb42-3f96-11e6-8653-2b75cf3b0f52.png)
