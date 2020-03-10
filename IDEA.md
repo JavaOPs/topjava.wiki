@@ -18,6 +18,10 @@
 
 ### <a href="http://stackoverflow.com/a/40556256/548473">Debug JSP</a>
 
+### [Сравнение файлов и папок в IntelliJ IDEA](https://habr.com/ru/post/491496/)
+
+### [Лучшие плагины IntelliJ IDEA](https://habr.com/ru/post/486578/)
+
 Справочник (поиск) по использованию горячих клавиш: `Ctrl+Shift+A`
 
 Если приложение работает, а IDEA отказывается и причина непонятна `File -> Invalidate Caches/Restart -> Invalidate and Restart`
