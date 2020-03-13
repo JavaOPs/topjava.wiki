@@ -28,7 +28,7 @@
 
 ### Выставить кодировку UTF-8 в консоли:
 
-**Help menu -> Edit Custom VM Options**: добавьте JVM
+**Help menu -> Edit Custom VM Options**: добавьте
 ```
  -Dfile.encoding=UTF-8
  -Dconsole.encoding=UTF-8`
