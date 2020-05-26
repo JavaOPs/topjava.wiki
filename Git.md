@@ -41,7 +41,7 @@ Git
 - проверить каждое изменение в `Version Control:Local Changes` -> **commit**
 - выполняете HW0 Optional
 - проверить каждое изменение в `Version Control:Local Changes` -> **commit**
-- проверить в `Version Control:Log`, что все патчи корректно закомитились и в `Version Control:Local Changes` **пусто**  -> **push**
+- проверить в `Version Control:Log`, что все изменения корректно закомитились и в `Version Control:Local Changes` **пусто**  -> **push**
 
 #### Урок 1:
 - переключаемся на `master`:  в IDEA внизу справа `Local Branches -> master -> checkout`
@@ -55,7 +55,7 @@ Git
 - проверить каждое изменение в `Version Control:Local Changes` -> **commit**
 - выполняете HW1 Optional
 - проверить каждое изменение в `Version Control:Local Changes` -> **commit**
-- проверить, что все патчи корректно закомитились в `Version Control:Log`, в `Version Control:Local Changes` **пусто** -> **push**
+- проверить, что все изменения корректно закомитились в `Version Control:Log`, в `Version Control:Local Changes` **пусто** -> **push**
 
 #### Урок 2:
 - переключаемся на `master`:  в IDEA внизу справа `Local Branches -> master -> checkout`
