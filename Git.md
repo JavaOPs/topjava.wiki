@@ -29,7 +29,7 @@ Git
 #### Вступительное занятие:
 - apply patch `Prepare_to_HW0.patch`
 - `git commit`
-- проверить, что все корректно закомитилось (в `Version Control:Local Changes` **пусто**) -> **push**
+- проверить, что все изменения корректно закомитилось (в `Version Control:Local Changes` **пусто**) -> **push**
 
 #### Домашнее задание HW0:
 - создать ветку `HW0`: в IDEA внизу справа `+ New Branch ->HW0`
