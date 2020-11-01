@@ -126,5 +126,6 @@
 
 Если она закончилась, можно 
 - купить (скидка 25% на месячное продление после окончания лицензии)
-- получить на 3 месяца, [порешав задачи на Stepik](https://stepik.org/course/2262). Можно решать не выходя из IDEA через [EduTools плагин](http://javaops.ru/view/story/story21#edutools). Ключ приходит в течение 24 часов.
+- получить на 3 месяца, [порешав задачи на Stepik](https://stepik.org/course/2262). Можно решать не выходя из IDEA через [EduTools плагин](http://javaops.ru/view/story/story21#edutools). Ключ приходит в течение 24 часов.  
+[Как получить лицензионный ключ от JetBrains?](https://support.stepik.org/hc/ru/articles/360010105180-Как-получить-лицензионный-ключ-от-JetBrains-)
 - купить или попросить у знакомых [студенческую почту](https://www.jetbrains.com/student)
