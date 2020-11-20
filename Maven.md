@@ -14,6 +14,8 @@
   - Maven в режиме offline и не подключен к инету. Кнопка `Toggle Offline Mode` в IDEA окошке Maven 
   - отсутствует в центральном maven репозитории. Проверяем тут [https://search.maven.org/#browse](https://search.maven.org/#browse)
 
+## Раскрасить логи внутри IDEA Terminal: `mvn -B test`
+
 ## Ресурсы
 - <a href="http://maven.apache.org/">Home Page</a>
 - <a href="http://www.apache-maven.ru/">Maven по русски</a>.
