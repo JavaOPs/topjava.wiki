@@ -25,7 +25,7 @@ Git
 Если только пробелы - делайте revert.
 
 
-## Как вести проект в локальном репозитории
+<h2 id="project">Как вести проект в локальном репозитории</h2>
 #### Вступительное занятие:
 - apply patch `Prepare_to_HW0.patch`
 - `git commit`
@@ -66,7 +66,7 @@ Git
 Так должна выглядеть ваш Version Control -> Log:
 ![branch](https://cloud.githubusercontent.com/assets/13649199/13716918/15c2a456-e7ef-11e5-9db2-8f2db69ff1e3.png)
 
-## Как откатить patch?
+<h2 id="revert">Как откатить patch?</h2>
 
 Version control -> Log
 Правой кнопкой на нужной ревизии -> `Reset Current Branch to Here`
@@ -102,7 +102,7 @@ Version control -> Log
 
 ![image](https://user-images.githubusercontent.com/13649199/39064400-0f345dc2-44d7-11e8-8a79-5faad4bd75f8.png)
 
-## Patch не накатывается (предлагает merge)
+<h2 id="merge">Patch не накатывается (предлагает merge)</h2>
 
 **Вероятнее всего Ваша ветка master не соответствует моей. Нужно просто сравнить проблемный файл.**
 
