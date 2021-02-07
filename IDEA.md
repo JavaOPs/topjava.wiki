@@ -26,7 +26,7 @@
 
 Если приложение работает, а IDEA отказывается и причина непонятна `File -> Invalidate Caches/Restart -> Invalidate and Restart`
 
-### Выставить кодировку UTF-8 в консоли:
+<h2 id="utf8">Выставить кодировку UTF-8 в консоли</h2>
 
 - `Help menu -> Edit Custom VM Options`: добавьте
 ```
