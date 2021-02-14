@@ -24,7 +24,11 @@
 
 Справочник (поиск) по использованию горячих клавиш: `Ctrl+Shift+A`
 
-Если приложение работает, а IDEA отказывается и причина непонятна `File -> Invalidate Caches/Restart -> Invalidate and Restart`
+**Если приложение работает, а IDEA отказывается и причина непонятна**
+- Maven -> первая кнопка: `Reload All Maven Projects`. 
+- Maven clean package
+- `File -> Invalidate Caches/Restart -> Invalidate and Restart`
+- Удалить `.idea` и `*.iml` и сделать проект заново
 
 <h2 id="utf8-console">Выставить кодировку UTF-8 в консоли</h2>
 
