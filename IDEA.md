@@ -47,7 +47,8 @@
 ## Показывать строчки в IDEA:
 ![image](https://cloud.githubusercontent.com/assets/13649199/18053369/b39438d6-6e07-11e6-8a74-dbf796ecb5d5.png)
 
-## Обновить зависимости в maven проекте:
+<h2 id="maven_update">Обновить зависимости в maven проекте:</h2>
+
 ![image](https://cloud.githubusercontent.com/assets/13649199/18507767/6b20f57e-7a7a-11e6-9f0c-8b175c152ff5.png)
 
 <h2 id="deploy_war">Деплой war в Tomcat (`Application Context` должен быть тот же, что и url приложения, деплоить надо `war exploded`)</h2>
