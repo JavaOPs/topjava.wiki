@@ -85,7 +85,7 @@ Version control -> Log
 ## Обновить проект из github: `Ctrl+T`
 ![update](https://user-images.githubusercontent.com/13649199/28744034-2fafcae2-7461-11e7-9d0d-dfb4fe0c4ae8.png)
 
-## Сравнить файл после определенного патча на github с локальным
+<h2 id="compare">Сравнить файл после определенного патча на github с локальным</h2>
 1. Идем в историю коммитов репозитория проекта:
 
 ![image](https://user-images.githubusercontent.com/13649199/39063950-59ffafd4-44d5-11e8-8b97-276fca11d460.png)
