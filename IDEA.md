@@ -106,8 +106,9 @@
 ![image](https://user-images.githubusercontent.com/13649199/75113178-70f05500-565c-11ea-8e84-9b524e41f29c.png)
 
 ## Добавить JPA:
+![image](https://user-images.githubusercontent.com/13649199/109398953-e4ecc980-7950-11eb-94d2-82fa8e43169d.png)
 
-![image](https://cloud.githubusercontent.com/assets/13649199/16520055/134bfb42-3f96-11e6-8653-2b75cf3b0f52.png)
+![image](https://user-images.githubusercontent.com/13649199/109398965-f46c1280-7950-11eb-8433-0ccede43267a.png)
 
 ![image](https://cloud.githubusercontent.com/assets/13649199/16520135/b87ba914-3f96-11e6-8758-4ebd45443165.png)
 
