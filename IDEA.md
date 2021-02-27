@@ -105,7 +105,8 @@
    - выбрать `PostgreSQL`
 ![image](https://user-images.githubusercontent.com/13649199/75113178-70f05500-565c-11ea-8e84-9b524e41f29c.png)
 
-## Добавить JPA:
+<h2 id="jpa">Добавить JPA:</h2>
+
 ![image](https://user-images.githubusercontent.com/13649199/109398953-e4ecc980-7950-11eb-94d2-82fa8e43169d.png)
 
 ![image](https://user-images.githubusercontent.com/13649199/109398965-f46c1280-7950-11eb-8433-0ccede43267a.png)
