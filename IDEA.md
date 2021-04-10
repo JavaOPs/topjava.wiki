@@ -1,4 +1,4 @@
-#### [Top 15 IntelliJ IDEA shortcuts, 8 min](https://www.youtube.com/watch?v=QYO5_riePOQ)
+### [Top 15 IntelliJ IDEA shortcuts, 8 min](https://www.youtube.com/watch?v=QYO5_riePOQ)
 
 ### <a href="http://jeeconf.com/archive/jeeconf-2013/materials/intellij-idea/">Эффективная работа с кодом в IntelliJ IDEA</a>
 
