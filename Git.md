@@ -132,6 +132,8 @@ Version control -> Log
 
 Если ваш файл совпадает с тем, что в репозитории и патч все равно не накатывается, напришите мне в личку- имя файла, номер патча и проблемные строки, я поправлю патч. Картинок с вашими ошибками слать НЕ НАДО, учимся грамотно определять и описывать проблему.
 
+### Или можно радикально решить проблему, [склонировав наш общий проект](https://github.com/JavaOPs/basejava/blob/master/lesson/lesson1.md#user-content-настройка-проекта) https://github.com/JavaWebinar/topjava
+
 ## Чем просматривать локально файлы в формате markdown ?
 - в IDEA, плагин **Markdown Navigator**
 - в Chrome, плагин <a href="https://chrome.google.com/webstore/detail/markdown-preview/jmchmkecamhbiokiopfpnfgbidieafmd">Markdown Preview</a> (в опциях надо разрешить открывать файлы по ссылкам)
