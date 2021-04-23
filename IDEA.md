@@ -29,7 +29,10 @@
 **Если приложение работает, а IDEA отказывается и причина непонятна**
 - Maven -> первая кнопка: `Reload All Maven Projects`. 
 - Maven clean package
-- `File -> Invalidate Caches/Restart -> Invalidate and Restart`
+- `File -> Invalidate Caches/Restart -> Поднять первые 2 галочки -> Invalidate and Restart`
+
+![image](https://user-images.githubusercontent.com/13649199/115931998-c7da0000-a494-11eb-87bc-11be22d15e27.png)
+
 - Удалить `.idea` и `*.iml` и сделать проект заново
 
 <h2 id="utf8-console">Выставить кодировку UTF-8 в консоли</h2>
