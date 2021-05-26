@@ -40,7 +40,7 @@
 - `Help menu -> Edit Custom VM Options`: добавьте
 ```
  -Dfile.encoding=UTF-8
- -Dconsole.encoding=UTF-8`
+ -Dconsole.encoding=UTF-8
 ```
 - Restart IntelliJ
 
