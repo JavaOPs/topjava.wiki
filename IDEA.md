@@ -26,7 +26,7 @@
 
 Справочник (поиск) по использованию горячих клавиш: `Ctrl+Shift+A`
 
-**Если приложение работает, а IDEA отказывается и причина непонятна**
+### <a id="not_work">Если приложение работает, а IDEA отказывается и причина непонятна</a>
 - Maven -> первая кнопка: `Reload All Maven Projects`. 
 - Maven clean package
 - `File -> Invalidate Caches/Restart -> Поднять первые 2 галочки -> Invalidate and Restart`
