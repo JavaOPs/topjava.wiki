@@ -90,6 +90,18 @@
 Также можно сконвертировать файл в нужную кодировку внизу в строке статуса (View -> Status Bar поднят).
 ![utf-8](https://cloud.githubusercontent.com/assets/13649199/10559841/e1b65654-7501-11e5-8913-d2b5b4e25087.png)
 
+-------------------------
+
+<h2 id="cache">Запускать браузер с чистым кэшем в инкогнито</h2>
+[Open browser in Incongnito mode](https://stackoverflow.com/questions/38243972/548473)
+
+`Settings... (Ctrl+Alt+S) -> Tools -> Web Browsers`
+
+- Default browser: First listed
+- Edit -> Command line options: `-incognito`
+
+![image](https://user-images.githubusercontent.com/13649199/128266892-581be158-a934-480a-89f1-fe6b9df07285.png)
+
 ---------------
 
 ## Поменять фонт по умолчанию (DejaVu) или **[новый JetBrains Mono](https://habr.com/ru/company/jugru/news/t/484134/)**:
