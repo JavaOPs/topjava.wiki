@@ -93,6 +93,7 @@
 -------------------------
 
 <h2 id="cache">Запускать браузер с чистым кэшем в инкогнито</h2>
+
 [Open browser in Incongnito mode](https://stackoverflow.com/questions/38243972/548473)
 
 `Settings... (Ctrl+Alt+S) -> Tools -> Web Browsers`
