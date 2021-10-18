@@ -89,6 +89,13 @@ Version control -> Log
 ## Обновить проект из github: `Ctrl+T`
 ![update](https://user-images.githubusercontent.com/13649199/28744034-2fafcae2-7461-11e7-9d0d-dfb4fe0c4ae8.png)
 
+<h2 id="shelve">Сохранить-восстановить Local Changes</h2>
+
+![image](https://user-images.githubusercontent.com/13649199/137738434-be2f8434-121f-4f0a-9907-d3a627e26418.png)
+![image](https://user-images.githubusercontent.com/13649199/137738473-b6199373-bac2-42ce-96b3-ea998466c409.png)
+
+Можно выбирать отдельные файлы и делать несколько Shelve
+
 <h2 id="compare">Сравнить файл после определенного патча на github с локальным</h2>
 1. Идем в историю коммитов репозитория проекта:
 
