@@ -148,11 +148,11 @@
 
 Читать javadoc можно напрямую, либо через `Ctrl+Q`
 
-<h2 id="licence">Внимание! Лизензия выдается JetBrains только один раз</h2>
+<h2 id="coupon">Внимание! Купон выдается JetBrains только один раз</h2>
 
 Если она закончилась, можно 
-- купить (скидка 25% на месячное продление после окончания лицензии)
+- [купить](https://www.jetbrains.com/ru-ru/idea/buy/#personal?billing=monthly) (скидка 25% на месячное продление после окончания лицензии)
 - получить на 3 месяца, [порешав задачи на Stepik](https://stepik.org/course/2262). Можно решать не выходя из IDEA через [EduTools плагин](http://javaops.ru/view/story/story21#edutools).  
 [Список курсов](https://support.stepik.org/hc/ru/articles/360010105180-Как-получить-лицензионный-ключ-от-JetBrains-), на которых дается ключ.
-- купить или попросить у знакомых [студенческую почту](https://www.jetbrains.com/student). [Cсылки по этим вариантам](https://javarush.ru/groups/posts/2110-intellij-idea-gayd-po-polucheniju-ultimate-versii-za-kopeyki)
+- купить или попросить у знакомых [студенческую почту](https://www.jetbrains.com/ru-ru/community/education/#students). [Cсылки по этим вариантам](https://javarush.ru/groups/posts/2110-intellij-idea-gayd-po-polucheniju-ultimate-versii-za-kopeyki)
 - Участвовать в [программе EAP (ранний доступ)](https://www.jetbrains.com/ru-ru/resources/eap/)
