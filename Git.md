@@ -167,3 +167,6 @@ Version control -> Log
 Клик на ревизии в `Local Changes` и -> `Interactively Rebase from Here...`
 - `action -> squash` - Склеить 
 - другие действия
+
+### [Расширение Chrome: дерево навигации по GitHub](https://chrome.google.com/webstore/detail/octotree-github-code-tree/bkhaagjahfmjljalopjnoealnfndnagc)
+![image](https://user-images.githubusercontent.com/13649199/150324746-2f4ff23a-884b-4d30-ba11-d3c28dc09823.png)  &nbsp;  ![image](https://user-images.githubusercontent.com/13649199/150324545-d137deef-f134-488d-bc2d-ca10fe7b29d1.png)
