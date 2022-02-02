@@ -20,7 +20,6 @@
 
 ## Ресурсы
 - <a href="http://maven.apache.org/">Home Page</a>
-- <a href="http://www.apache-maven.ru/">Maven по русски</a>.
 - <a href="http://search.maven.org/#browse">The Central Repository</a>
 - <a href="http://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html">Build Lifecycle</a>.
 - <a href="http://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html">Dependency Mechanism</a>
