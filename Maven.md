@@ -15,6 +15,8 @@
   - В выбранном Maven профиле этих зависимостей нет. Если хотите подтянуть - включите этот профиль.
   - Maven в режиме offline и не подключен к инету. Кнопка `Toggle Offline Mode` в IDEA окошке Maven 
   - отсутствует в центральном maven репозитории. Проверяем тут [https://search.maven.org/#browse](https://search.maven.org/#browse)
+  - пробуем поставить Maven (скачать и распаковать достаточно, внести `mvn` в переменную окружения PATH)  и сделать в каталоге проекта `mvn compile`
+  - можно добавить debug информацию, если nok: `mvn -X compile`
 
 ## Раскрасить логи внутри IDEA Terminal: `mvn -B test`
 
