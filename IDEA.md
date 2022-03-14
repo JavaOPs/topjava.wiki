@@ -26,7 +26,7 @@
 
 Справочник (поиск) по использованию горячих клавиш: `Ctrl+Shift+A`
 
-### <a id="not_work">Если приложение работает, а IDEA отказывается и причина непонятна</a>
+## <a id="not_work">Если приложение работает, а IDEA отказывается и причина непонятна</a>
 - Maven -> первая кнопка: `Reload All Maven Projects`. 
 - Maven clean package
 - `File -> Invalidate Caches/Restart -> Поднять первые 2 галочки -> Invalidate and Restart`
@@ -44,7 +44,7 @@
 ```
 - Restart IntelliJ
 
-### Советы по настройка остальных опций:
+## Советы по настройка остальных опций:
 - [Slow startup time on Windows](https://youtrack.jetbrains.com/issue/IDEA-211178#focus=streamItem-27-3412218.0-0)
 - [Customize IntelliJ IDEA Memory](http://tomaszdziurko.com/2015/11/1-and-the-only-one-to-customize-intellij-idea-memory-settings)
 - [Increase IDE memory limit in IntelliJ IDEA](https://stackoverflow.com/questions/13578062)
