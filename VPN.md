@@ -1,3 +1,4 @@
+## Обход блокировок
 ### Поставить VPN
 - **Для Chrome [плагин Touch VPN](https://chrome.google.com/webstore/detail/touch-vpn-secure-and-unli/bihmplhobchoageeokmgbdihknkjbknd?hl=ru)**    
 Его можно прикрепить (Pin) на панель и включать только на проблемных сайтах
