@@ -115,7 +115,8 @@ Version control -> Log
 
 <h2 id="merge">Patch не накатывается (предлагает merge)</h2>
 
-**Вероятнее всего Ваша ветка master не соответствует моей. Нужно просто сравнить проблемный файл.**
+**Вероятнее всего Ваша ветка master не соответствует моей.   
+Нужно просто сравнить проблемный файл без игнорирования пробелов (вверху сравнения режим *Do not ignore*).**
 
  Например открываете проблемный класс на github в режиме Raw (кнопка справа вверху над классом, например `https://raw.githubusercontent.com/JavaWebinar/topjava02/master/src/main/java/ru/javawebinar/topjava/web/meal/UserMealRestController.java`, копируете его (`Ctrl+A, Ctrl+C`) и сравниваете со своим в IDEA: `View->Compare with Clipboard`.
 
