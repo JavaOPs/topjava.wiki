@@ -1,6 +1,7 @@
 ### [План стажировки](https://github.com/JavaOPs/topjava/blob/master/description.md)
 - [Вводное занятие](https://github.com/JavaOPs/topjava#Вводное-занятие)
 - Архитектура проекта. Персистентность: 5 занятий
+- Начиная с 4го занятия участники самостоятельно пишут [выпускной проект](https://github.com/JavaOPs/topjava/blob/master/graduation.md)
 - Разработка WEB: 5 занятий
 - Заключительное занятие,  деплой в [Heroku](http://topjava.herokuapp.com)
 
