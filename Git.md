@@ -148,6 +148,8 @@ Version control -> Log
 
 ### Или можно радикально решить проблему, [склонировав наш общий проект](https://github.com/JavaOPs/basejava/blob/master/lesson/lesson1.md#user-content-настройка-проекта) https://github.com/JavaWebinar/topjava
 
+Дополнительно: [Resolving Git Merge Conflicts in IntelliJ IDEA](https://foojay.io/today/resolving-git-merge-conflicts-in-intellij-idea/)
+
 ## Чем просматривать локально файлы в формате markdown ?
 - в IDEA, плагин **Markdown Navigator**
 - в Chrome, плагин <a href="https://chrome.google.com/webstore/detail/markdown-preview/jmchmkecamhbiokiopfpnfgbidieafmd">Markdown Preview</a> (в опциях надо разрешить открывать файлы по ссылкам)
