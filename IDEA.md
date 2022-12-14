@@ -148,11 +148,12 @@
 
 Читать javadoc можно напрямую, либо через `Ctrl+Q`
 
-<h2 id="coupon">Внимание! По правилам JetBrains купон они выдаеют только один раз</h2>
+<h2 id="coupon">JetBrains Ultimate Trial действует 30 дней</h2>
 
-Если она закончилась, можно 
-- [купить](https://www.jetbrains.com/ru-ru/idea/buy/#personal?billing=monthly) (не для РФ, скидка 25% на месячное продление после окончания лицензии)
-- получить на 3 месяца, [порешав задачи на Stepik](https://support.stepik.org/hc/ru/articles/360010105180-Как-получить-лицензионный-ключ-от-JetBrains-). Можно решать не выходя из IDEA через [EduTools плагин](http://javaops.ru/view/story/story21#edutools)
-- купить или попросить у знакомых [студенческую почту](https://www.jetbrains.com/ru-ru/community/education/#students). [Cсылки по этим вариантам](https://javarush.ru/groups/posts/2110-intellij-idea-gayd-po-polucheniju-ultimate-versii-za-kopeyki)
-- Участвовать в [программе EAP (ранний доступ, пока программа раннего доступа закрыта, так как недавно вышла новая версия)](https://www.jetbrains.com/ru-ru/resources/eap/)
-- Участникам - пишите в личку
+Поле окончания, можно:
+- Получить на 3 месяца, [порешав задачи на Stepik](https://support.stepik.org/hc/ru/articles/360010105180-Как-получить-лицензионный-ключ-от-JetBrains-). Можно решать не выходя из IDEA через [EduTools плагин](http://javaops.ru/view/story/story21#edutools)
+- Купить или попросить у знакомых [студенческую почту](https://www.jetbrains.com/ru-ru/community/education/#students). Cсылки [по этим вариантам](https://javarush.ru/groups/posts/2110-intellij-idea-gayd-po-polucheniju-ultimate-versii-za-kopeyki)
+- Программа [раннего доступа EAP](https://www.jetbrains.com/ru-ru/resources/eap/) пока закрыта, так как недавно вышла новая версия
+- [Купить](https://www.jetbrains.com/ru-ru/idea/buy/#personal?billing=monthly), ссылка [для РФ](https://www.syssoft.ru/JetBrains/JetBrains-IntelliJ-IDEA/)
+- [Переустановить Trial](https://www.youtube.com/watch?v=sW7uO_8OatE&)
+- Участникам - пишите в личку для других вариантов
