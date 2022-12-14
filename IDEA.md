@@ -150,7 +150,7 @@
 
 <h2 id="coupon">JetBrains Ultimate Trial действует 30 дней</h2>
 
-Поле окончания, можно:
+Поле окончании, для учебных целей можно:
 - Получить на 3 месяца, [порешав задачи на Stepik](https://support.stepik.org/hc/ru/articles/360010105180-Как-получить-лицензионный-ключ-от-JetBrains-). Можно решать не выходя из IDEA через [EduTools плагин](http://javaops.ru/view/story/story21#edutools)
 - Купить или попросить у знакомых [студенческую почту](https://www.jetbrains.com/ru-ru/community/education/#students). Cсылки [по этим вариантам](https://javarush.ru/groups/posts/2110-intellij-idea-gayd-po-polucheniju-ultimate-versii-za-kopeyki)
 - Программа [раннего доступа EAP](https://www.jetbrains.com/ru-ru/resources/eap/) пока закрыта, так как недавно вышла новая версия
