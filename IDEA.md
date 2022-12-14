@@ -148,7 +148,7 @@
 
 Читать javadoc можно напрямую, либо через `Ctrl+Q`
 
-<h2 id="coupon">JetBrains Ultimate Trial действует 30 дней</h2>
+<h2 id="licence">JetBrains Ultimate Trial действует 30 дней</h2>
 
 Поле окончании, для учебных целей можно:
 - Получить на 3 месяца, [порешав задачи на Stepik](https://support.stepik.org/hc/ru/articles/360010105180-Как-получить-лицензионный-ключ-от-JetBrains-). Можно решать не выходя из IDEA через [EduTools плагин](http://javaops.ru/view/story/story21#edutools)
