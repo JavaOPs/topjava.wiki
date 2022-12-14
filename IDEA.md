@@ -155,4 +155,5 @@
 - получить на 3 месяца, [порешав задачи на Stepik](https://stepik.org/course/2262). Можно решать не выходя из IDEA через [EduTools плагин](http://javaops.ru/view/story/story21#edutools).  
 [Список курсов](https://support.stepik.org/hc/ru/articles/360010105180-Как-получить-лицензионный-ключ-от-JetBrains-), на которых дается ключ.
 - купить или попросить у знакомых [студенческую почту](https://www.jetbrains.com/ru-ru/community/education/#students). [Cсылки по этим вариантам](https://javarush.ru/groups/posts/2110-intellij-idea-gayd-po-polucheniju-ultimate-versii-za-kopeyki)
-- Участвовать в [программе EAP (ранний доступ)](https://www.jetbrains.com/ru-ru/resources/eap/)
+- Участвовать в [программе EAP (ранний доступ, пока программа раннего доступа закрыта, так как недавно вышла новая версия)](https://www.jetbrains.com/ru-ru/resources/eap/)
+- участникам - пишите в личку
