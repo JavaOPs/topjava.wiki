@@ -45,6 +45,7 @@
 - Restart IntelliJ
 
 <h2 id="settings">Советы по настройка остальных опций</h2>
+
 - [Slow startup time on Windows](https://youtrack.jetbrains.com/issue/IDEA-211178#focus=streamItem-27-3412218.0-0)
 - [Customize IntelliJ IDEA Memory](http://tomaszdziurko.com/2015/11/1-and-the-only-one-to-customize-intellij-idea-memory-settings)
 - [Increase IDE memory limit in IntelliJ IDEA](https://stackoverflow.com/questions/13578062)
