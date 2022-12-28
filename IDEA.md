@@ -44,10 +44,11 @@
 ```
 - Restart IntelliJ
 
-## Советы по настройка остальных опций:
+<h2 id="settings">Советы по настройка остальных опций</h2>
 - [Slow startup time on Windows](https://youtrack.jetbrains.com/issue/IDEA-211178#focus=streamItem-27-3412218.0-0)
 - [Customize IntelliJ IDEA Memory](http://tomaszdziurko.com/2015/11/1-and-the-only-one-to-customize-intellij-idea-memory-settings)
 - [Increase IDE memory limit in IntelliJ IDEA](https://stackoverflow.com/questions/13578062)
+- [Configure the terminal emulator](https://www.jetbrains.com/help/idea/terminal-emulator.html#configure-the-terminal-emulator)
 
 ## Показывать строчки в IDEA:
 ![image](https://cloud.githubusercontent.com/assets/13649199/18053369/b39438d6-6e07-11e6-8a74-dbf796ecb5d5.png)
