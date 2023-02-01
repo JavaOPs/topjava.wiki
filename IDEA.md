@@ -133,9 +133,9 @@
 
 ![image](https://cloud.githubusercontent.com/assets/13649199/16520135/b87ba914-3f96-11e6-8758-4ebd45443165.png)
 
-## Для динамической перегрузки ресурсов кнопка нажмите кнопку `Update Resource on Frame Deactivation`
+<h2 id="update_runtime">Для динамической перегрузки ресурсов кнопка нажмите кнопку `Update Resource on Frame Deactivation`</h2>
 
-![image](https://cloud.githubusercontent.com/assets/13649199/22221467/4819a2f4-e1c4-11e6-9d03-4fe7fcdaafb9.png)
+![image](https://user-images.githubusercontent.com/13649199/216185863-ed535918-79f4-4738-9f82-8c0c075abf4b.png)
 
 ## В spring-db.xml неактивные профили не становаться серыми
 
