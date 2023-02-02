@@ -157,5 +157,5 @@
 - Купить или попросить у знакомых [студенческую почту](https://www.jetbrains.com/ru-ru/community/education/#students). Cсылки [по этим вариантам](https://javarush.ru/groups/posts/2110-intellij-idea-gayd-po-polucheniju-ultimate-versii-za-kopeyki)
 - Программа [раннего доступа EAP](https://www.jetbrains.com/ru-ru/resources/eap/) пока закрыта, так как недавно вышла новая версия
 - [Купить](https://www.jetbrains.com/ru-ru/idea/buy/#personal?billing=monthly), ссылка [для РФ](https://www.syssoft.ru/JetBrains/JetBrains-IntelliJ-IDEA/)
-- [Переустановить Trial](https://www.youtube.com/watch?v=sW7uO_8OatE&)
+- [Переустановить Trial](https://www.youtube.com/watch?v=sW7uO_8OatE&) или [Бесплатная активация](https://www.youtube.com/watch?v=Xr3h2VHRtFY)
 - Участникам - пишите в личку для других вариантов
