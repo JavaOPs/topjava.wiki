@@ -42,6 +42,8 @@
  -Dfile.encoding=UTF-8
  -Dconsole.encoding=UTF-8
 ```
+Также для IDEA возможно поможет [откат на JDK-17](https://javarush.com/groups/posts/1077-problema-s-kodirovkoy-v-intellij-idea)
+
 - Restart IntelliJ
 
 <h2 id="settings">Советы по настройка остальных опций</h2>
