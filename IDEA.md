@@ -157,7 +157,7 @@
 Поле окончании, для учебных целей можно:
 - Купить или попросить у знакомых [студенческую почту](https://www.jetbrains.com/ru-ru/community/education/#students). Cсылки [по этим вариантам](https://javarush.ru/groups/posts/2110-intellij-idea-gayd-po-polucheniju-ultimate-versii-za-kopeyki)
 - [Купить](https://www.jetbrains.com/ru-ru/idea/buy/#personal?billing=monthly), ссылка [для РФ](https://www.syssoft.ru/JetBrains/JetBrains-IntelliJ-IDEA/)
+- Устанавливать на 30 дней по [программе раннего доступа EAP](https://www.jetbrains.com/ru-ru/resources/eap/)
 - [Переустановить Trial](https://www.youtube.com/watch?v=sW7uO_8OatE&) или [Бесплатная активация](https://www.youtube.com/watch?v=Xr3h2VHRtFY)
 - Не работает:
-  - Программа [раннего доступа EAP](https://www.jetbrains.com/ru-ru/resources/eap/) пока закрыта, так как недавно вышла новая версия
   - [За решение задач на Stepik](https://support.stepik.org/hc/ru/articles/360010105180-Как-получить-лицензионный-ключ-от-JetBrains-) (можно не выходя из IDEA через [EduTools плагин](http://javaops.ru/view/story/story21#edutools)) лицензий с января 2023г не выдают.
