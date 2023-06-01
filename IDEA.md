@@ -155,7 +155,7 @@
 <h2 id="licence">JetBrains Ultimate Trial действует 30 дней</h2>
 
 Поле окончании, для учебных целей можно:
-- Купить или попросить у знакомых [студенческую почту](https://www.jetbrains.com/ru-ru/community/education/#students). Cсылки [по этим вариантам](https://javarush.ru/groups/posts/2110-intellij-idea-gayd-po-polucheniju-ultimate-versii-za-kopeyki)
+- Купить или попросить у знакомых [школьную или студенческую почту](https://www.jetbrains.com/ru-ru/community/education/#students) (для школьника - на школьном портале есть почта). Cсылки [по этим вариантам](https://javarush.ru/groups/posts/2110-intellij-idea-gayd-po-polucheniju-ultimate-versii-za-kopeyki). Сделать [заявку на получения ключа](https://www.jetbrains.com/shop/eform/students), на эту почту придет письмо с ссылкой для подтверждения, затем письмо с ключем на 1 год.
 - [Купить](https://www.jetbrains.com/ru-ru/idea/buy/#personal?billing=monthly), ссылка [для РФ](https://www.syssoft.ru/JetBrains/JetBrains-IntelliJ-IDEA/)
 - Устанавливать на 30 дней по [программе раннего доступа EAP](https://www.jetbrains.com/ru-ru/resources/eap/)
 - [Переустановить Trial](https://www.youtube.com/watch?v=sW7uO_8OatE&) или [Бесплатная активация](https://www.youtube.com/watch?v=Xr3h2VHRtFY)
