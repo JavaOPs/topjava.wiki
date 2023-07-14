@@ -139,7 +139,7 @@
 
 ![image](https://user-images.githubusercontent.com/13649199/216185863-ed535918-79f4-4738-9f82-8c0c075abf4b.png)
 
-## В spring-db.xml неактивные профили не становаться серыми
+## В spring-db.xml неактивные профили не становяться серыми
 
 Проверьте
 ![image](https://cloud.githubusercontent.com/assets/13649199/22104238/562485bc-de4f-11e6-9efb-dc2f5e4132c6.png)
