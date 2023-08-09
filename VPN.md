@@ -1,8 +1,8 @@
 ## Обход блокировок, например для регистрации в Slack или [LinkedIn](https://www.linkedin.com/)
 ### Поставить VPN
 - Chrome plugin, поставьте любой рабочий. Их можно прикрепить (Pin) на панель и включать только на проблемных сайтах
+  - [**Free VPN**](https://chrome.google.com/webstore/detail/free-vpn-for-chrome-vpn-p/majdfhpaihoncoakbjgbdhglocklcgno)
   - [AdGuard VPN](https://chrome.google.com/webstore/detail/adguard-vpn-%E2%80%94-free-secure/hhdobjgopfphlmjbmnpglhfcgppchgje)
-  - [Free VPN](https://chrome.google.com/webstore/detail/free-vpn-for-chrome-vpn-p/majdfhpaihoncoakbjgbdhglocklcgno)
   - [ZenMate](https://chrome.google.com/webstore/detail/free-vpn-zenmate-best-vpn/fdcgdnkidjaadafnichfpabhfomcebme?hl=ru)
   - [Psiphon VPN](https://www.comss.ru/page.php?id=7820), можно в том числе со смартфона
 - [AdGuard VPN на компе](https://adguard-vpn.com/ru/welcome.html)
