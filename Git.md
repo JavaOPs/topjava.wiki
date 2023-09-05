@@ -72,6 +72,14 @@ Git
 ### Как вернуть отсутствующую вкладку `Local Changes` внутри версии Control/Git`
 ![image](https://user-images.githubusercontent.com/13649199/120651426-6e97c000-c487-11eb-8bcc-8a4e1f351d70.png)
 
+<h2 id="apply">Как применить patch?</h2>
+
+- Скачайте патч в папку проекта (например сделайте в корне каталог `patch`)
+- Кликните на патче правой кнопкой и сделайте Apply Patch
+
+![image](https://github.com/JavaOPs/topjava/assets/13649199/bc63ab26-07ce-4ea3-9e4a-3be50e3322fb)
+- Если проблема с патчем, смотрите [Patch не накатывается (предлагает merge)](#merge)
+
 <h2 id="revert">Как откатить patch?</h2>
 
 Version control -> Log
