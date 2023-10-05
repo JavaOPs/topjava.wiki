@@ -26,7 +26,7 @@
 
 Справочник (поиск) по использованию горячих клавиш: `Ctrl+Shift+A`
 
-## <a id="not_work">Если приложение работает, а IDEA отказывается и причина непонятна</a>
+## <a name="not_work">Если приложение работает, а IDEA отказывается и причина непонятна</a>
 - Maven -> первая кнопка: `Reload All Maven Projects`. 
 - Maven clean package
 - `File -> Invalidate Caches/Restart -> Поднять первые 2 галочки -> Invalidate and Restart`
@@ -35,7 +35,7 @@
 
 - Удалить `.idea` и `*.iml` и сделать проект заново
 
-<h2 id="utf8-console">Выставить кодировку UTF-8 в консоли</h2>
+<h2 name="utf8-console">Выставить кодировку UTF-8 в консоли</h2>
 
 - `Help menu -> Edit Custom VM Options`: добавьте
 ```
@@ -46,7 +46,7 @@
 
 - Restart IntelliJ
 
-<h2 id="settings">Советы по настройка остальных опций</h2>
+<h2 name="settings">Советы по настройка остальных опций</h2>
 
 - [Slow startup time on Windows](https://youtrack.jetbrains.com/issue/IDEA-211178#focus=streamItem-27-3412218.0-0)
 - [Customize IntelliJ IDEA Memory](http://tomaszdziurko.com/2015/11/1-and-the-only-one-to-customize-intellij-idea-memory-settings)
@@ -56,11 +56,11 @@
 ## Показывать строчки в IDEA:
 ![image](https://cloud.githubusercontent.com/assets/13649199/18053369/b39438d6-6e07-11e6-8a74-dbf796ecb5d5.png)
 
-<h2 id="maven_update">Обновить зависимости в maven проекте:</h2>
+<h2 name="maven_update">Обновить зависимости в maven проекте:</h2>
 
 ![image](https://cloud.githubusercontent.com/assets/13649199/18507767/6b20f57e-7a7a-11e6-9f0c-8b175c152ff5.png)
 
-<h2 id="deploy_war">Деплой war в Tomcat (`Application Context` должен быть тот же, что и url приложения, деплоить надо `war exploded`)</h2>
+<h2 name="deploy_war">Деплой war в Tomcat (`Application Context` должен быть тот же, что и url приложения, деплоить надо `war exploded`)</h2>
 
 ![tomcat](https://cloud.githubusercontent.com/assets/975870/11599106/057932c4-9ad6-11e5-9e9e-fe9fd389532e.png)
 
@@ -96,7 +96,7 @@
 
 -------------------------
 
-<h2 id="cache">Запускать браузер с чистым кэшем в инкогнито</h2>
+<h2 name="cache">Запускать браузер с чистым кэшем в инкогнито</h2>
 
 [Open browser in Incongnito mode](https://stackoverflow.com/questions/38243972/548473)
 
@@ -127,7 +127,7 @@
    - выбрать `PostgreSQL`
 ![image](https://user-images.githubusercontent.com/13649199/75113178-70f05500-565c-11ea-8e84-9b524e41f29c.png)
 
-<h2 id="jpa">Добавить JPA:</h2>
+<h2 name="jpa">Добавить JPA:</h2>
 
 ![image](https://user-images.githubusercontent.com/13649199/109398953-e4ecc980-7950-11eb-94d2-82fa8e43169d.png)
 
@@ -135,7 +135,7 @@
 
 ![image](https://cloud.githubusercontent.com/assets/13649199/16520135/b87ba914-3f96-11e6-8758-4ebd45443165.png)
 
-<h2 id="update_runtime">Для динамической перегрузки ресурсов кнопка нажмите кнопку `Update Resource on Frame Deactivation`</h2>
+<h2 name="update_runtime">Для динамической перегрузки ресурсов кнопка нажмите кнопку `Update Resource on Frame Deactivation`</h2>
 
 ![image](https://user-images.githubusercontent.com/13649199/216185863-ed535918-79f4-4738-9f82-8c0c075abf4b.png)
 
@@ -152,7 +152,7 @@
 
 Читать javadoc можно напрямую, либо через `Ctrl+Q`
 
-<h2 id="licence">JetBrains Ultimate Trial действует 30 дней</h2>
+<h2 name="licence">JetBrains Ultimate Trial действует 30 дней</h2>
 
 JetBrains ушла из РФ. Поле окончании, для учебных целей можно:
 - Купить или попросить у знакомых [школьную или студенческую почту (не РФ)](https://www.jetbrains.com/ru-ru/community/education/#students). Cсылки [по этим вариантам](https://javarush.ru/groups/posts/2110-intellij-idea-gayd-po-polucheniju-ultimate-versii-za-kopeyki). Сделать [заявку на получения ключа](https://www.jetbrains.com/shop/eform/students), на эту почту придет письмо с ссылкой для подтверждения, затем письмо с ключем на 1 год.
