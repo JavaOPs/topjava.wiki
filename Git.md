@@ -27,7 +27,7 @@ Git
 Если только пробелы - делайте revert.
 
 
-<h2 id="project">Как вести проект в локальном репозитории</h2>
+<h2 name="project">Как вести проект в локальном репозитории</h2>
 
 #### Вступительное занятие:
 - apply patch `Prepare_to_HW0.patch`
@@ -72,7 +72,7 @@ Git
 ### Как вернуть отсутствующую вкладку `Local Changes` внутри версии Control/Git`
 ![image](https://user-images.githubusercontent.com/13649199/120651426-6e97c000-c487-11eb-8bcc-8a4e1f351d70.png)
 
-<h2 id="apply">Как применить patch?</h2>
+<h2 name="apply">Как применить patch?</h2>
 
 - Скачайте патч в папку проекта (например сделайте в корне каталог `patch`)
 - Кликните на патче правой кнопкой и сделайте Apply Patch
@@ -80,7 +80,7 @@ Git
 ![image](https://github.com/JavaOPs/topjava/assets/13649199/bc63ab26-07ce-4ea3-9e4a-3be50e3322fb)
 - Если проблема с патчем, смотрите [Patch не накатывается (предлагает merge)](#merge)
 
-<h2 id="revert">Как откатить patch?</h2>
+<h2 name="revert">Как откатить patch?</h2>
 
 Version control -> Log
 Правой кнопкой на нужной ревизии -> `Reset Current Branch to Here`
@@ -99,14 +99,14 @@ Version control -> Log
 ## Обновить проект из github: `Ctrl+T`
 ![update](https://user-images.githubusercontent.com/13649199/28744034-2fafcae2-7461-11e7-9d0d-dfb4fe0c4ae8.png)
 
-<h2 id="shelve">Сохранить-восстановить Local Changes</h2>
+<h2 name="shelve">Сохранить-восстановить Local Changes</h2>
 
 ![image](https://user-images.githubusercontent.com/13649199/137738434-be2f8434-121f-4f0a-9907-d3a627e26418.png)
 ![image](https://user-images.githubusercontent.com/13649199/137738473-b6199373-bac2-42ce-96b3-ea998466c409.png)
 
 Можно выбирать отдельные файлы и делать несколько Shelve
 
-<h2 id="compare">Сравнить файл после определенного патча на github с локальным</h2>
+<h2 name="compare">Сравнить файл после определенного патча на github с локальным</h2>
 1. Идем в историю коммитов репозитория проекта:
 
 ![image](https://user-images.githubusercontent.com/13649199/39063950-59ffafd4-44d5-11e8-8b97-276fca11d460.png)
@@ -123,7 +123,7 @@ Version control -> Log
 
 ![image](https://user-images.githubusercontent.com/13649199/39064400-0f345dc2-44d7-11e8-8a79-5faad4bd75f8.png)
 
-<h2 id="merge">Patch не накатывается (предлагает merge)</h2>
+<h2 name="merge">Patch не накатывается (предлагает merge)</h2>
 
 **Вероятнее всего Ваша ветка master не соответствует моей.   
 Нужно просто сравнить проблемный файл без игнорирования пробелов (вверху сравнения режим *Do not ignore*).**
@@ -167,7 +167,7 @@ Version control -> Log
 - откатываете ревизии до "хорошего" патча [Как откатить patch](#Как-откатить-patch) с выбором `Hard` (все локальные изменения также пропадут). Затем накатываете патчи заново по порядку.
 - Сделайте fork, либо `clone` с нашего репозиторий c уже примененными патчами (см ниже).
 
-<h2 id="clone">Клонирование проекта</h2>
+<h2 name="clone">Клонирование проекта</h2>
 
 - Создайте локальную копию проекта: `git clone https://github.com/..../project`
 - Перейдите в каталог проекта: `cd project`
@@ -185,7 +185,7 @@ Version control -> Log
 ### [Расширение Chrome: дерево навигации по GitHub](https://chrome.google.com/webstore/detail/octotree-github-code-tree/bkhaagjahfmjljalopjnoealnfndnagc)
 ![image](https://user-images.githubusercontent.com/13649199/150324746-2f4ff23a-884b-4d30-ba11-d3c28dc09823.png)  &nbsp;  ![image](https://user-images.githubusercontent.com/13649199/150324545-d137deef-f134-488d-bc2d-ca10fe7b29d1.png)
 
-<h2 id="commit">Какие должны быть коммиты</h2>
+<h2 name="commit">Какие должны быть коммиты</h2>
 Основное - коммит желательно относить к одному функционалу и после него код проекта был рабочий (конечно же бывают исключения).    
 На большие комиты сложно делать ревью и их сложно тестировать. Если к комиту можно написать краткий красивый комментарий о том, что он делает (внимание: бизнес назначение функционала - именно ЧТО, а не КАК) - то обычно все ок. При разработке его можно трактовать как save point в игре - точка, с которой можно восстановиться, когда вас убили или все плохо:) Если они слишком частые-маленькие, при заливке в рабочий проект их можно объединять (см. выше).
 <br><br>    
