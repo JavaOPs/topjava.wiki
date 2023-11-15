@@ -3,6 +3,13 @@ Git
 
 ### <a href="http://info.javarush.ru/idea_help/2014/02/14/Руководство-пользователя-IntelliJ-IDEA-Основы-работы-с-системами-контроля-версий-.html">Основы работы с системами контроля версий в IntelliJ IDEA</a>
 
+<h2 name="apply_patch">Применение(накатываение) патча</h2>
+Скачайте патч в проект (в корень или сделать подкаталог patch) и правой кнопкой мыши на нем -> Apply Patch: 
+  
+<p>
+
+![Apply Patch](https://ucarecdn.com/a873907b-c431-4e7b-9399-193c54911303/)  
+
 <h2 name="rules">Правила работы с патчами на проекте</h2>
 
 - Как накатывать патчи есть в видео вступительного занятия <a href="https://github.com/JavaOPs/topjava#-6-работа-с-проектом-выполнять-инструкции">Работа с проектом<a/>
@@ -181,9 +188,6 @@ Version control -> Log
 Клик на ревизии в `Local Changes` и -> `Interactively Rebase from Here...`
 - `action -> squash` - Склеить 
 - другие действия
-
-### [Расширение Chrome: дерево навигации по GitHub](https://chrome.google.com/webstore/detail/octotree-github-code-tree/bkhaagjahfmjljalopjnoealnfndnagc)
-![image](https://user-images.githubusercontent.com/13649199/150324746-2f4ff23a-884b-4d30-ba11-d3c28dc09823.png)  &nbsp;  ![image](https://user-images.githubusercontent.com/13649199/150324545-d137deef-f134-488d-bc2d-ca10fe7b29d1.png)
 
 <h2 name="commit">Какие должны быть коммиты</h2>
 Основное - коммит желательно относить к одному функционалу и после него код проекта был рабочий (конечно же бывают исключения).    
