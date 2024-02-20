@@ -152,6 +152,10 @@
 
 Читать javadoc можно напрямую, либо через `Ctrl+Q`
 
+<h2 name="commit">Move Changes tab inside Git</h2>
+
+![image](https://github.com/JavaOPs/topjava/assets/13649199/0d78bb1d-f730-4799-8bce-2c62822021cd)
+
 <h2 name="licence">JetBrains Ultimate Trial действует 30 дней</h2>
 
 JetBrains ушла из РФ. Поле окончании, для учебных целей можно:
