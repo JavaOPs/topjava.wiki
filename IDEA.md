@@ -26,6 +26,15 @@
 
 Справочник (поиск) по использованию горячих клавиш: `Ctrl+Shift+A`
 
+## <a name="download">Скачивание IDEA и плагинов из РФ</a>
+- IDEA: ссылку вида https://download.jetbrains.com/idea/ideaIU-2024.2.1.exe меняете на https://download-cdn.jetbrains.com/idea/ideaIU-2024.2.1.exe 
+- Plugins: 
+  - находите плагин на сайте jetbrains, например https://plugins.jetbrains.com/plugin/9525--env-files-support
+  - переходите на вкладку versions, жмете download
+  - переходите по ссылке вида https://plugins.jetbrains.com/files/9525/589325/idea-php-dotenv-plugin-2024.2.1.zip?updateId=589325&pluginId=9525&family=INTELLIJ , получаете ошибку 451
+  - меняете в урле plugins.jetbrains.com на downloads.marketplace.jetbrains.com, ссылка становится такой: https://downloads.marketplace.jetbrains.com/files/24765/598669/ide-workspace-242.22650.zip?updateId=598669&pluginId=24765&family=INTELLIJ
+  - скачиваете архив. В идее в раздеел plugins жмете шестеренку, там Install Plugin from disk.
+
 ## <a name="not_work">Если приложение работает, а IDEA отказывается и причина непонятна</a>
 - Maven -> первая кнопка: `Reload All Maven Projects`. 
 - Maven clean package
