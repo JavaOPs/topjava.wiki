@@ -167,15 +167,15 @@
 
 <h2 name="licence">JetBrains Ultimate Trial действует 30 дней</h2>
 
-JetBrains ушла из РФ. Поле окончании, для учебных целей можно:
-- Когда триал закончится:
-  - Обновить версию (если устарела) и снова выбрать в окне активации снова триал (<a href="#download">Скачивание IDEA и плагинов из РФ</a>)
-  - [Переустановить Trial](https://www.youtube.com/watch?v=sW7uO_8OatE&) или [бесплатная активация](https://www.youtube.com/watch?v=Xr3h2VHRtFY)
-  - Создать новый gmail, войти под ним в JetBrains, запросить trial для нового аккаунта
-  - Устанавливать на 30 дней по [программе раннего доступа EAP](https://www.jetbrains.com/ru-ru/resources/eap/)
+JetBrains ушла из РФ. Поле окончании триала можно (<a href="#download">cкачивание IDEA и плагинов из РФ</a>)
+- Поставить [GigaIDE от СБЕРа](https://habr.com/ru/companies/haulmont/articles/828828/)
+- Обновить версию (если устарела) и снова выбрать в окне активации снова триал
+- [Переустановить Trial](https://www.youtube.com/watch?v=sW7uO_8OatE&) или [бесплатная активация](https://www.youtube.com/watch?v=Xr3h2VHRtFY)
+- Создать новый gmail, войти под ним в JetBrains, запросить trial для нового аккаунта
+- Устанавливать на 30 дней по [программе раннего доступа EAP](https://www.jetbrains.com/ru-ru/resources/eap/)
 - Найти объявления на Авито об активации студенческой лицензии
 - Купить или попросить у знакомых [школьную или студенческую почту (**не РФ**)](https://www.jetbrains.com/ru-ru/community/education/#students). Cсылки [по этим вариантам](https://javarush.ru/groups/posts/2110-intellij-idea-gayd-po-polucheniju-ultimate-versii-za-kopeyki). Сделать [заявку на получения ключа](https://www.jetbrains.com/shop/eform/students), на эту почту придет письмо с ссылкой для подтверждения, затем письмо с ключем на 1 год.
 - [Купить](https://www.jetbrains.com/ru-ru/idea/buy/#personal?billing=monthly), ссылка [для РФ](https://www.syssoft.ru/JetBrains/JetBrains-IntelliJ-IDEA/)
-- Кряки (https://t.me/JavaOPs/20184 и ниже)
+- Кряки (https://t.me/JavaOPs/20184 и ниже), [rutracker IDEA Ultimate 2024.2.3](https://rutracker.org/forum/viewtopic.php?t=6577904)
 - Не работает:
   - [За решение задач на Stepik](https://support.stepik.org/hc/ru/articles/360010105180-Как-получить-лицензионный-ключ-от-JetBrains-) (можно не выходя из IDEA через [EduTools плагин](http://javaops.ru/view/story/story21#edutools)) лицензий с января 2023г не выдают.
