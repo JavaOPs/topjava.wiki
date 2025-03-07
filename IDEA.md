@@ -32,7 +32,7 @@
   - находите плагин на сайте jetbrains, например https://plugins.jetbrains.com/plugin/9525--env-files-support
   - переходите на вкладку versions, жмете download
   - переходите по ссылке вида https://plugins.jetbrains.com/files/9525/589325/idea-php-dotenv-plugin-2024.2.1.zip?updateId=589325&pluginId=9525&family=INTELLIJ , получаете ошибку 451
-  - меняете в урле plugins.jetbrains.com на downloads.marketplace.jetbrains.com, ссылка становится такой: https://downloads.marketplace.jetbrains.com/files/24765/598669/ide-workspace-242.22650.zip?updateId=598669&pluginId=24765&family=INTELLIJ
+  - [включаете VPN](https://github.com/JavaOPs/topjava/wiki/VPN) или меняете в урле plugins.jetbrains.com на downloads.marketplace.jetbrains.com, ссылка становится такой: https://downloads.marketplace.jetbrains.com/files/24765/598669/ide-workspace-242.22650.zip?updateId=598669&pluginId=24765&family=INTELLIJ
   - скачиваете архив. В идее в раздеел plugins жмете шестеренку, там [Install Plugin from disk](https://www.jetbrains.com/help/idea/managing-plugins.html#install_plugin_from_disk).
 
 ## <a name="not_work">Если приложение работает, а IDEA отказывается и причина непонятна</a>
