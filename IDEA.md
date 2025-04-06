@@ -27,6 +27,7 @@
 Справочник (поиск) по использованию горячих клавиш: `Ctrl+Shift+A`
 
 ## <a name="download">Скачивание IDEA и плагинов из РФ</a>
+- Работать на новой [IntelliJ IDEA Early Access Program](https://www.jetbrains.com/idea/nextversion/)
 - IDEA: ссылку вида https://download.jetbrains.com/idea/ideaIU-2024.2.1.exe меняете на https://download-cdn.jetbrains.com/idea/ideaIU-2024.2.1.exe 
 - Plugins: 
   - находите плагин на сайте jetbrains, например https://plugins.jetbrains.com/plugin/9525--env-files-support
