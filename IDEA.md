@@ -168,7 +168,8 @@
 
 <h2 name="licence">JetBrains Ultimate Trial действует 30 дней</h2>
 
-JetBrains ушла из РФ. Поле окончании триала можно (<a href="#download">cкачивание IDEA и плагинов из РФ</a>)
+
+JetBrains ушла из РФ (<a href="#download">cкачивание IDEA и плагинов из РФ</a>). Поле окончании триала можно:
 - Поставить [GigaIDE от СБЕРа](https://habr.com/ru/companies/haulmont/articles/828828/)
 - Обновить версию (если устарела) и снова выбрать в окне активации снова триал
 - [Переустановить Trial](https://www.youtube.com/watch?v=sW7uO_8OatE&) или [бесплатная активация](https://www.youtube.com/watch?v=Xr3h2VHRtFY)
