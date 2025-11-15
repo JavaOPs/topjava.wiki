@@ -7,9 +7,8 @@
 
 ### Поставить VPN
 - Chrome plugin, поставьте любой рабочий. Их можно прикрепить (Pin) на панель и включать только на проблемных сайтах
-  - [Browsec VPN](https://chromewebstore.google.com/detail/browsec-vpn-free-vpn-for/omghfjlpggmjjaagoclmmobgdodcjboh?hl=ru)
+  - [**Browsec VPN**](https://chromewebstore.google.com/detail/browsec-vpn-free-vpn-for/omghfjlpggmjjaagoclmmobgdodcjboh?hl=ru)
   - [Planet VPN](https://chromewebstore.google.com/detail/free-vpn-proxy-and-ad-blo/hipncndjamdcmphkgngojegjblibadbe)
-  - [**Free VPN**](https://chrome.google.com/webstore/detail/free-vpn-for-chrome-vpn-p/majdfhpaihoncoakbjgbdhglocklcgno)
   - [AdGuard VPN](https://chrome.google.com/webstore/detail/adguard-vpn-%E2%80%94-free-secure/hhdobjgopfphlmjbmnpglhfcgppchgje)
   - [ZenMate](https://chrome.google.com/webstore/detail/free-vpn-zenmate-best-vpn/fdcgdnkidjaadafnichfpabhfomcebme?hl=ru)
   - [Psiphon VPN](https://www.comss.ru/page.php?id=7820), можно в том числе со смартфона
