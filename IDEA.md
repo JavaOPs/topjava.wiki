@@ -178,6 +178,4 @@ JetBrains ушла из РФ (<a href="#download">cкачивание IDEA и п
 - Найти объявления на Авито об активации студенческой лицензии
 - Купить или попросить у знакомых [школьную или студенческую почту (**не РФ**)](https://www.jetbrains.com/ru-ru/community/education/#students). Cсылки [по этим вариантам](https://javarush.ru/groups/posts/2110-intellij-idea-gayd-po-polucheniju-ultimate-versii-za-kopeyki). Сделать [заявку на получения ключа](https://www.jetbrains.com/shop/eform/students), на эту почту придет письмо с ссылкой для подтверждения, затем письмо с ключем на 1 год.
 - [Купить](https://www.jetbrains.com/ru-ru/idea/buy/#personal?billing=monthly), ссылка [для РФ](https://www.syssoft.ru/JetBrains/JetBrains-IntelliJ-IDEA/)
-- Кряки (https://t.me/JavaOPs/20184 и ниже), [rutracker IDEA Ultimate 2024.2.3](https://rutracker.org/forum/viewtopic.php?t=6577904)
-- Не работает:
-  - [За решение задач на Stepik](https://support.stepik.org/hc/ru/articles/360010105180-Как-получить-лицензионный-ключ-от-JetBrains-) (можно не выходя из IDEA через [EduTools плагин](http://javaops.ru/view/story/story21#edutools)) лицензий с января 2023г не выдают.
+- C января 2023г [за решение задач на Stepik](https://support.stepik.org/hc/ru/articles/360010105180-Как-получить-лицензионный-ключ-от-JetBrains-) лицензий не выдают
